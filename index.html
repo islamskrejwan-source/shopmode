@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SHOPMODE | Store</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header><a class="logo" href="/">SHOP<span>MODE</span></a>
+    <nav><a href="/admin/">Admin</a><a href="/delivery/">Delivery</a>
+      <button id="cart-open">Cart (<span id="cart-count">0</span>)</button></nav>
+  </header>
+  <main>
+    <section class="hero"><p class="eyebrow">SHOPMODE STORE</p>
+      <h1>Discover the catalog</h1><p>Browse products and place your order.</p></section>
+    <section>
+      <div class="tools"><h2>Products</h2>
+        <input id="search" type="search" placeholder="Search products" aria-label="Search products">
+        <select id="category" aria-label="Category"><option value="">All categories</option></select>
+      </div>
+      <p id="message" role="status"></p>
+      <div id="catalog" class="catalog"></div>
+    </section>
+  </main>
+  <dialog id="cart-dialog">
+    <h2>Your cart</h2><div id="cart-items"></div><p id="total"></p>
+    <form id="checkout">
+      <h3>Delivery details</h3>
+      <label>Full name<input name="name" required autocomplete="name"></label>
+      <label>Mobile number (10 digits)<input name="phone" type="tel" inputmode="numeric" pattern="[0-9]{10}" required autocomplete="tel-national"></label>
+      <label>Alternate phone (optional)<input name="alternatePhone" type="tel" inputmode="numeric" pattern="[0-9]{10}"></label>
+      <label>House / flat and street<textarea name="address" required autocomplete="street-address"></textarea></label>
+      <label>Landmark (optional)<input name="landmark" placeholder="Nearby place"></label>
+      <label>City<input name="city" required autocomplete="address-level2"></label>
+      <label>State<input name="state" required autocomplete="address-level1"></label>
+      <label>PIN code<input name="pincode" inputmode="numeric" pattern="[0-9]{6}" required autocomplete="postal-code"></label>
+      <fieldset>
+        <legend>Payment method</legend>
+        <label class="payment-choice"><input type="radio" name="paymentMethod" value="COD" checked> Cash on Delivery</label>
+        <p class="payment-note">Online payment is not available yet.</p>
+      </fieldset>
+      <p id="checkout-error" role="alert"></p>
+      <div class="buttons"><button type="button" id="cart-close">Close</button><button id="place">Place order</button></div>
+    </form>
+  </dialog>
+</body>
+</html>

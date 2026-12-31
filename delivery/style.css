@@ -1,0 +1,17 @@
+* { box-sizing:border-box }
+body { margin:0; background:#f2f6f5; color:#17343a; font:16px/1.5 system-ui,sans-serif }
+header { display:flex; justify-content:space-between; align-items:center; gap:1rem; flex-wrap:wrap; background:#12353b; color:white; padding:1rem 5% }
+nav,.tools { display:flex; align-items:center; gap:1rem; flex-wrap:wrap }
+a { color:inherit }
+main { width:min(1000px,92%); margin:2rem auto }
+aside { background:#fff4d9; color:#62450c; border-radius:12px; padding:1rem; margin-bottom:1.5rem }
+h1,h2,p { margin:0 0 .5rem }
+h1 { font-size:clamp(2rem,5vw,3rem); letter-spacing:-.04em }
+.tools { margin:1.5rem 0 }
+button,select { font:inherit; border:1px solid #b8cdca; border-radius:9px; padding:.55rem .8rem }
+button { background:#08776d; color:white; cursor:pointer }
+#orders { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr)); gap:1rem }
+article { padding:1.2rem; background:white; border:1px solid #d5e2df; border-radius:16px; overflow-wrap:anywhere }
+article select { width:100%; margin:.6rem 0 }
+ul { padding-left:1.25rem }
+#message { color:#526875 }

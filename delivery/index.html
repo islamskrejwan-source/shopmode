@@ -1,1 +1,24 @@
-<!-- SHOPMODE delivery page -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SHOPMODE | Delivery</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header><strong>SHOPMODE · Delivery</strong><nav><a href="/">Store</a><a href="/admin/">Admin</a></nav></header>
+  <main>
+    <aside>Local development only · Customer details are visible on this page.</aside>
+    <h1>Delivery dashboard</h1>
+    <p>Review customer orders and update delivery progress.</p>
+    <div class="tools">
+      <label>Status <select id="filter"><option value="">All orders</option><option>Pending</option><option>Out for delivery</option><option>Delivered</option></select></label>
+      <button id="refresh">Refresh</button>
+    </div>
+    <p id="message" role="status"></p>
+    <section id="orders"></section>
+  </main>
+</body>
+</html>
